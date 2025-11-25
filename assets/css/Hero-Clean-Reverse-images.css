@@ -1,0 +1,39 @@
+.fit-cover {
+  object-fit: cover;
+}
+
+.guitarra {
+  filter: grayscale(90%);
+}
+
+.estudio {
+  filter: grayscale(90%);
+}
+
+G {
+}
+
+.nba {
+  filter: grayscale(90%);
+}
+
+.guitarra:hover {
+  filter: grayscale(0);
+}
+
+.estudio:hover {
+  filter: grayscale(0%);
+}
+
+.nba:hover {
+  filter: grayscale(0%);
+}
+
+.piano.gatito {
+  filter: grayscale(90%);
+}
+
+.piano.gatito:hover {
+  filter: grayscale(0);
+}
+
